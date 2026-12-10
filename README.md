@@ -13,7 +13,7 @@
 ### 🤝 Open Source Contributions
 
 <!-- OSS_CONTRIBUTIONS_START -->
-**31 merged pull requests across 10 OpenTelemetry repositories.**
+Merged pull requests in OpenTelemetry, Prometheus, and other open source projects. [![OpenTelemetry merged PRs](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Amerged%20author%3Ayuminn-k%20org%3Aopen-telemetry&label=OpenTelemetry%20merged%20PRs)](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ayuminn-k+org%3Aopen-telemetry&type=pullrequests)
 
 #### 🔭 OpenTelemetry
 
@@ -35,7 +35,7 @@
 - **Lambda**: Showed the real config error when the collector fails to start, instead of only its closed state ([#2735](https://github.com/open-telemetry/opentelemetry-lambda/pull/2735))
 
 <details>
-<summary>21 more in OpenTelemetry</summary>
+<summary>More in OpenTelemetry</summary>
 
 - [opentelemetry-collector #16410](https://github.com/open-telemetry/opentelemetry-collector/pull/16410): Link team code owners to their GitHub team page
 - [opentelemetry-collector-contrib #49326](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/49326): Link to the warnings section from the SSH check receiver docs
@@ -61,14 +61,14 @@
 
 </details>
 
-#### 🔥 Prometheus ecosystem · 5 merged
+#### 🔥 Prometheus ecosystem
 
 - **Thanos**: Made range queries reuse cached results from compatible smaller steps ([#8876](https://github.com/thanos-io/thanos/pull/8876))
 - **Cortex**: Added Alibaba Cloud OSS as a storage backend for blocks, ruler, and alertmanager ([#7907](https://github.com/cortexproject/cortex/pull/7907))
 - **Prometheus Operator**: Made `Probe` report whether a PrometheusAgent selected or rejected it ([#8930](https://github.com/prometheus-operator/prometheus-operator/pull/8930))
 
 <details>
-<summary>2 more in the Prometheus ecosystem</summary>
+<summary>More in the Prometheus ecosystem</summary>
 
 - [prometheus/alertmanager #5324](https://github.com/prometheus/alertmanager/pull/5324): Test how Discord and Webex notification failures are classified
 - [prometheus/statsd_exporter #714](https://github.com/prometheus/statsd_exporter/pull/714): Add an endpoint to clear metrics without a restart
@@ -78,7 +78,7 @@
 #### 🧩 More projects
 
 <details>
-<summary>Kubernetes &amp; infrastructure · 54 merged</summary>
+<summary>Kubernetes &amp; infrastructure</summary>
 
 - [Azure/azure-functions-core-tools #5914](https://github.com/Azure/azure-functions-core-tools/pull/5914): Support load balancers that expose only a hostname
 - [backube/volsync #2209](https://github.com/backube/volsync/pull/2209): Compile controller tests with any mover disabled
@@ -138,7 +138,7 @@
 </details>
 
 <details>
-<summary>Developer tools &amp; libraries · 25 merged</summary>
+<summary>Developer tools &amp; libraries</summary>
 
 - [a2aproject/a2a-go #573](https://github.com/a2aproject/a2a-go/pull/573): Tell a stopped agent apart from a crashed one
 - [callstack/agent-device #4346](https://github.com/callstack/agent-device/pull/4346): Normalize rejected cleanup of durable resources
@@ -168,5 +168,5 @@
 
 </details>
 
-121 merged pull requests across 80 repositories in total since June 2026. [See all →](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ayuminn-k+-user%3Ayuminn-k+-org%3Anextbeat-dev+-org%3Aformona+merged%3A%3E%3D2026-06-01&type=pullrequests)
+[See all merged pull requests →](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ayuminn-k+-user%3Ayuminn-k+-org%3Anextbeat-dev+-org%3Aformona+merged%3A%3E%3D2026-06-01&type=pullrequests)
 <!-- OSS_CONTRIBUTIONS_END -->
