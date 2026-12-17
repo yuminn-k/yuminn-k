@@ -2,6 +2,7 @@
 
 ### 👨‍💻 My Career
 - [nextbeat Co., Ltd.](https://www.nextbeat.co.jp/) Site Reliability Engineer (Tokyo, Japan, 26.09 ~ )
+- [OpenTelemetry](https://opentelemetry.io/) Organization Member (26.12 ~ )
 - [LIFULL Co., Ltd.](https://lifull.com/) Product Engineer (Tokyo, Japan, 25.04 ~ 26.08)
 
 ### 🌟 Areas of Interest
