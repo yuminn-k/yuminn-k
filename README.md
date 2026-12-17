@@ -15,7 +15,7 @@
 
 <!-- OSS_CONTRIBUTIONS_START -->
 [![OpenTelemetry merged PRs](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Amerged%20author%3Ayuminn-k%20org%3Aopen-telemetry&label=OpenTelemetry%20merged%20PRs)](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ayuminn-k+org%3Aopen-telemetry&type=pullrequests)
-[![OSS merged PRs](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Amerged%20author%3Ayuminn-k%20org%3Aopen-telemetry&label=OpenTelemetry%20merged%20PRs)](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ayuminn-k+-user%3Ayuminn-k+-org%3Anextbeat-dev+-org%3Aformona+-org%3Aryokushaka+merged%3A%3E%3D2026-06-01&type=pullrequests)
+[![OSS merged PRs](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Amerged%20author%3Ayuminn-k%20-user%3Ayuminn-k%20-org%3Anextbeat-dev%20-org%3Aformona%20-org%3Aryokushaka%20merged%3A%3E%3D2026-06-01&label=OSS%20merged%20PRs)](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ayuminn-k+-user%3Ayuminn-k+-org%3Anextbeat-dev+-org%3Aformona+-org%3Aryokushaka+merged%3A%3E%3D2026-06-01&type=pullrequests)
 
 Merged pull requests in OpenTelemetry, Prometheus, and other open source projects.
 
